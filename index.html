@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - SoutienBTC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🤝 Fasha</div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="create-article.html">Publier un besoin</a>
+                <a href="#" id="logoutBtn">Déconnexion</a>
+            </div>
+            <div class="user-info" id="userInfo">
+                <span id="userNameDisplay"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Ensemble, soutenons-nous avec le Bitcoin ⚡</h1>
+            <p>Des Burundais et amis du Burundi unis sans frontières ni problèmes de change</p>
+        </section>
+
+        <section class="filters">
+            <h2>Articles récents</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="probleme">Problèmes</button>
+                <button class="filter-btn" data-filter="talent">Talents</button>
+                <button class="filter-btn" data-filter="sante">Santé</button>
+                <button class="filter-btn" data-filter="education">Éducation</button>
+            </div>
+        </section>
+
+        <section class="articles-grid" id="articlesGrid">
+            <!-- Les articles seront chargés ici par JavaScript -->
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

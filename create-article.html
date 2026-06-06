@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publier un besoin - SoutienBTC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🤝 SoutienBTC</div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="create-article.html" class="active">Publier un besoin</a>
+                <a href="#" id="logoutBtn2">Déconnexion</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="create-article-section">
+            <h1>✨ Publier mon besoin d'aide</h1>
+            
+            <form id="createArticleForm">
+                <!-- Informations générales -->
+                <div class="form-group">
+                    <label>Titre de l'article <span class="required">*</span></label>
+                    <input type="text" id="titre" required placeholder="Ex: Aide pour mes frais médicaux / Soutien pour mon projet">
+                    <span class="field-hint">Un titre clair attire plus d'attention</span>
+                </div>
+
+                <div class="form-group">
+                    <label>Catégorie <span class="required">*</span></label>
+                    <select id="categorie" required>
+                        <option value="">-- Sélectionnez une catégorie --</option>
+                        <option value="probleme">⚠️ Problème personnel</option>
+                        <option value="talent">🎨 Talent à développer</option>
+                        <option value="sante">🏥 Santé / Médical</option>
+                        <option value="education">📚 Éducation / Formation</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Description courte <span class="required">*</span></label>
+                    <textarea id="descriptionCourte" rows="2" required placeholder="Résumez votre situation en 1-2 phrases. Ce texte apparaîtra dans la liste des articles..."></textarea>
+                    <span class="field-hint">Apparaît dans la page d'accueil - maximum 150 caractères</span>
+                </div>
+
+                <!-- BLOC 1 : Identité -->
+                <div class="form-block">
+                    <h3>📋 Bloc 1 - Qui êtes-vous ?</h3>
+                    <textarea id="blocIdentite" rows="3" placeholder="Exemple : 
+Je m'appelle Jean Niyonzima, j'habite à Bujumbura. Je suis père de 3 enfants et petit commerçant. 
+Je suis membre de SoutienBTC depuis janvier 2026..."></textarea>
+                    <span class="field-hint">Présentez-vous pour inspirer confiance</span>
+                </div>
+
+                <!-- BLOC 2 : Le cas / La demande -->
+                <div class="form-block">
+                    <h3>❤️ Bloc 2 - Décrivez votre situation</h3>
+                    <textarea id="blocCas" rows="6" required placeholder="Expliquez en détails :
+• Comment la situation est arrivée
+• Pourquoi vous avez besoin d'aide
+• Quel montant en BTC vous souhaitez recevoir
+• Comment cette aide va changer votre vie..."></textarea>
+                    <span class="field-hint">Soyez honnête et précis - plus de détails = plus de confiance</span>
+                </div>
+
+                <!-- Adresse Bitcoin -->
+                <div class="form-group">
+                    <label>⚡ Adresse Bitcoin (pour recevoir les dons)</label>
+                    <input type="text" id="adresseBTC" placeholder="bc1xxxx... ou 3xxxx... ou 1xxxx...">
+                    <span class="field-hint">Si vous n'avez pas d'adresse BTC, créez un portefeuille gratuit sur Muun ou Wallet of Satoshi</span>
+                </div>
+
+                <button type="submit" class="btn-primary">🚀 Publier mon article</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
